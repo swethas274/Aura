@@ -1,20 +1,7 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+## Project Overview
 
-# Run and deploy your AI Studio app
+Aura is an experimental chatbot designed to explore how conversational systems can respond more thoughtfully to human emotions. The goal of this project is to improve the way chatbots interpret and respond to emotional cues in conversations, creating interactions that feel more empathetic and supportive rather than purely transactional.
 
-This contains everything you need to run your app locally.
+The project began as an idea to experiment with building AI tools quickly through “vibe coding” — focusing on rapid prototyping and iterative experimentation instead of long development cycles. Using this approach, Aura was developed as a proof-of-concept chatbot that attempts to adapt its responses based on the emotional tone of user messages.
 
-View your app in AI Studio: https://ai.studio/apps/drive/1hEEDYr1oDon8cZTKDMcKKAxUfNa115Zy
-
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Aura is not intended to replace professional support systems, but rather to explore how conversational AI can become more emotionally aware and responsive. This repository documents the prototype, experiments, and ideas behind building emotionally intelligent conversational systems.
